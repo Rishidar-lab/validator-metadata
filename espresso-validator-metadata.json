@@ -1,0 +1,15 @@
+{
+  "name": "Codespace Solutions Validator",
+  "description": "Espresso mainnet-1 sequencer validator operated by Codespace Solutions. Security-focused operator with dual-GPU infrastructure and 24/7 Tailscale remote management from Tamil Nadu, India.",
+  "website": "https://codespacesolutions.in",
+  "contact": "rishi@codespacesolutions.in",
+  "location": "Cuddalore, Tamil Nadu, India",
+  "operator": "Rishi Dhanasekaran (parzival)",
+  "infrastructure": "CYPHERDOME — Ubuntu 24.04, RTX 4070 12GB, Tailscale-managed, tmux persistent sessions",
+  "commission": "5%",
+  "validator_address": "0x4f6300454F21bd5e17E6f936cD52A30F53496e8B",
+  "registration_tx": "0xb6604f4523db3b76b85353612ff47bee4fef0e2806276a852947252aaf425a7b",
+  "network": "Espresso Mainnet-1",
+  "node_type": "Regular sequencer node (non-DA)",
+  "established": "2026-05-01"
+}
